@@ -26,6 +26,7 @@ const TAB_LABELS: Record<ProductFeatureKey, string> = {
   merge: 'Merge',
   split: 'Split',
   pdfToWord: 'PDF to Word',
+  edit: 'Fill PDF',
 };
 
 const SELECT_LABELS: Record<ProductFeatureKey, string> = {
@@ -33,6 +34,7 @@ const SELECT_LABELS: Record<ProductFeatureKey, string> = {
   merge: 'Merge PDF',
   split: 'Split PDF',
   pdfToWord: 'PDF to Word',
+  edit: 'Fill PDF',
 };
 
 type ToolConfig = {
@@ -77,6 +79,14 @@ const TOOL_CONFIG: Record<ProductFeatureKey, ToolConfig> = {
     ariaLabel: 'Choose PDF file to convert to Word',
     maxFileSizeMb: 50,
   },
+  edit: {
+    title: 'Drop your PDF here',
+    hint: 'PDF · Max 50MB',
+    processing: 'Loading…',
+    simulatedSummary: 'Ready to fill',
+    ariaLabel: 'Choose PDF file to fill',
+    maxFileSizeMb: 50,
+  },
 };
 
 const DEDICATED_PAGES: Partial<Record<ProductFeatureKey, string>> = {
@@ -84,6 +94,7 @@ const DEDICATED_PAGES: Partial<Record<ProductFeatureKey, string>> = {
   compress: '/compress-pdf',
   merge: '/merge-pdf',
   pdfToWord: '/pdf-to-word',
+  edit: '/edit-pdf',
 };
 
 export function ToolHub({ features }: { features: SerializableFeature[] }) {

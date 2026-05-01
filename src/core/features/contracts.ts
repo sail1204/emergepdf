@@ -4,7 +4,8 @@ export type ProductFeatureKey =
   | "merge"
   | "split"
   | "compress"
-  | "pdfToWord";
+  | "pdfToWord"
+  | "edit";
 
 export type ProcessingConfig = {
   endpoint: string;

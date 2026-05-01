@@ -15,4 +15,8 @@ export const toolMarketingCopy = {
     heading: "Convert PDF to Word online free",
     description: "Turn PDFs into editable documents with layout preserved.",
   },
+  edit: {
+    heading: "Fill PDF online free",
+    description: "Add text, signatures, tick marks, and whiteout to any PDF instantly.",
+  },
 } as const;
