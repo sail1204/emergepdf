@@ -56,10 +56,33 @@
 ---
 
 ## Up next / ideas
-- Image stamp tool (insert logo, photo)
-- Freehand drawing/annotation
-- Page numbers overlay
-- Cloudflare R2 storage + 60-min auto-delete
-- Analytics (Vercel Analytics or Plausible)
-- Error monitoring (Sentry)
-- Auth / subscription (Phase 2)
+
+### High impact, low effort
+- **Rotate pages** — single-page or bulk rotate before download; pure client-side with pdf-lib
+- **Delete pages** — select and remove pages from a PDF; client-side, reuses pdfjs thumbnail grid
+- **Page numbering** — stamp page numbers (position, font, format) via pdf-lib in Fill PDF
+- **Dark mode** — CSS tokens already set up; needs a `prefers-color-scheme` pass + toggle
+- **Thumbnail preview on hover** — popover with first page rendered as mini canvas on `mouseenter`; pdfjs renders at ~200px into an offscreen canvas
+
+### High impact, medium effort
+- **PDF to Image** — export pages as PNG/JPG; pdfjs renders to canvas client-side already
+- **Image to PDF** — drag in JPGs/PNGs, combine into a PDF; pdf-lib supports this client-side
+- **Password protect / unlock** — set or remove a PDF password; pdf-lib has encryption support
+- **Word to PDF** — reverse of PDF to Word; needs LibreOffice on the Render backend
+
+### Fill PDF enhancements
+- **Image stamp tool** — insert logo or photo onto a page; pdf-lib embedPng/embedJpg
+- **Freehand drawing** — free-draw on a canvas overlay, flatten to image, stamp with pdf-lib
+- **Keyboard shortcuts** — Ctrl+Z undo, Ctrl+S download, Escape deselect tool in Fill PDF editor
+
+### Growth / monetisation
+- **SEO pages** — unique `<title>`, `<meta description>`, Open Graph tags, HowTo schema, keyword copy per tool route; Next.js `generateMetadata`
+- **Batch processing** — process multiple files at once (e.g. compress 10 PDFs in one go)
+- **Share link** — short URL to processed file (needs Cloudflare R2 + expiry)
+- **Browser extension** — right-click any PDF link → open in EmergePDF
+
+### Infrastructure
+- **Cloudflare R2 storage + 60-min auto-delete** — store processed files, cron job deletes after 60 min
+- **Analytics** — Vercel Analytics or Plausible
+- **Error monitoring** — Sentry
+- **Auth / subscription** — Phase 2
