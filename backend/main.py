@@ -20,6 +20,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://emergepdf.com",
+        "https://emergepdf.vercel.app",
         "http://localhost:3000",
     ],
     allow_methods=["POST"],
