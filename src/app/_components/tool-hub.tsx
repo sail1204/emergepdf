@@ -83,6 +83,7 @@ const DEDICATED_PAGES: Partial<Record<ProductFeatureKey, string>> = {
   split: '/split-pdf',
   compress: '/compress-pdf',
   merge: '/merge-pdf',
+  pdfToWord: '/pdf-to-word',
 };
 
 export function ToolHub({ features }: { features: SerializableFeature[] }) {
