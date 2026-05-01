@@ -6,6 +6,7 @@ from fastapi.responses import JSONResponse
 
 from compress import router as compress_router
 from merge import router as merge_router
+from pdf_to_word import router as pdf_to_word_router
 from split import router as split_router
 
 app = FastAPI(title="EmergePDF API")
@@ -30,6 +31,7 @@ app.add_middleware(
 app.include_router(split_router)
 app.include_router(compress_router)
 app.include_router(merge_router)
+app.include_router(pdf_to_word_router)
 
 
 @app.get("/health")
