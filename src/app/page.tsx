@@ -1,0 +1,82 @@
+import Link from 'next/link';
+
+import { toolMarketingCopy } from '@/content/tools';
+import { getEnabledFeatures } from '@/core/features/registry';
+
+import { ToolHub } from './_components/tool-hub';
+import styles from './page.module.css';
+
+function ToolCardIcon({ featureKey }: { featureKey: string }) {
+  if (featureKey === 'compress') return (
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path d="M9 2v10M6 9l3 4 3-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+      <path d="M3 14h12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+      <rect x="2" y="3" width="4" height="3" rx="1" stroke="currentColor" strokeWidth="1.2"/>
+      <rect x="12" y="3" width="4" height="3" rx="1" stroke="currentColor" strokeWidth="1.2"/>
+    </svg>
+  );
+  if (featureKey === 'merge') return (
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path d="M3 4h5v10H3zM10 4h5v10h-5z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/>
+      <path d="M8 9h2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+    </svg>
+  );
+  if (featureKey === 'split') return (
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path d="M4 3h10v12H4z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/>
+      <path d="M4 9h10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeDasharray="2 1.5"/>
+    </svg>
+  );
+  return (
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path d="M3 4h5v10H3zM10 4h5v10h-5z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/>
+      <path d="M7.5 9h3M9 7.5L10.5 9 9 10.5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+  );
+}
+
+export default function HomePage() {
+  const features = getEnabledFeatures();
+
+  return (
+    <>
+      <main>
+        <div className={styles.container}>
+          <ToolHub features={features.map(({ entry: _, ...rest }) => rest)} />
+        </div>
+
+        <div className={styles.container}>
+          <section className={styles.toolsSection}>
+            <p className={styles.sectionLabel}>All tools</p>
+            <div className={styles.toolsGrid}>
+              {features.map((feature) => {
+                const copy = toolMarketingCopy[feature.key];
+                return (
+                  <Link key={feature.key} href={feature.route} className={styles.toolCard}>
+                    <div className={styles.toolCardIcon} aria-hidden="true">
+                      <ToolCardIcon featureKey={feature.key} />
+                    </div>
+                    <span className={styles.toolCardName}>{feature.name}</span>
+                    <span className={styles.toolCardDesc}>{copy.description}</span>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer className={styles.footer}>
+        <div className={styles.container}>
+          <div className={styles.footerInner}>
+            <span className={styles.footerCopy}>© 2026 EmergePDF</span>
+            <nav className={styles.footerLinks} aria-label="Footer">
+              <Link href="/privacy">Privacy</Link>
+              <Link href="/terms">Terms</Link>
+            </nav>
+          </div>
+        </div>
+      </footer>
+    </>
+  );
+}

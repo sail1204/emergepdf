@@ -1,0 +1,52 @@
+The Product Vision
+A privacy-first, no-nonsense PDF tool built on the WhatsApp philosophy — fewer features, but whatever exists works flawlessly. Not trying to beat iLovePDF at breadth. Winning on quality, trust, and simplicity.
+
+Core Tools (Launch with These 4 Only)
+Merge → Split → Compress → Word↔PDF
+These cover 85% of all PDF tool usage globally. Everything else comes later, if ever.
+
+Differentiation
+Three things no top competitor does simultaneously:
+
+Genuinely free with no dark patterns or bait-and-switch paywalls
+Better output quality than iLovePDF — especially on compression and Word conversion
+Non-intrusive ads — one clean banner during file processing only. No popups, no redirects
+
+The positioning: "PDF tools that actually work."
+
+Monetisation
+
+Phase 1: Ad-supported. One ad shown during processing. Clean, honest, non-interruptive
+Phase 2: Remove ads for $3–4/month. Simplest possible upgrade
+Phase 3: B2B API layer for businesses needing bulk processing — the real long-term money
+
+
+Tech Stack
+LayerToolCostFrontendNext.js on VercelFree tierMerge / Splitpypdf or qpdfFreeCompressGhostscriptFreeWord ↔ PDFCloudConvert API~$0.01–0.02/conversionFile storageCloudflare R2Free up to 10GBAuto-delete filesCron job, 1 hourFree
+Total monthly burn to launch: under $100/month
+
+Traffic Strategy
+Pure SEO. One landing page per tool, each optimised for exact-match search intent:
+
+/merge-pdf → "merge pdf files free"
+/compress-pdf → "compress pdf without losing quality"
+/pdf-to-word → "convert pdf to word online free"
+/split-pdf → "split pdf into pages"
+
+No paid ads. No social media. SEO compounds over 6–12 months and becomes the traffic engine.
+
+Competition Snapshot
+PlayerWeaknessYour edge vs themiLovePDFAggressive paywall, no AI, no previewTrust + qualitySmallpdf$12/month, very restrictive free tierGenerous free tierPDF24Free but ugly, weak English SEOBetter UX + English SEOAdobeExpensive, bloatedEveryone fleeing Adobe is your TAM
+
+Revenue Reality Check
+TrafficMonthly Ad Revenue50K visits~$150–400200K visits~$600–1,6001M visits~$3,000–8,000
+First 6 months: coffee money. The bet is SEO compounds. By month 12 with good execution you could be at 200K+ visits and cash-flow positive on infrastructure.
+
+The Build Sequence
+Month 1–2: Build the 4 core tools. Obsess over output quality. Fast, clean UI. Mobile responsive.
+Month 2–3: Launch. Set up the 4 SEO landing pages properly from day one. Submit to ProductHunt for initial burst.
+Month 3–6: Content and backlinks. Reach out to "how to PDF" tutorial writers. Get listed. Build organic traffic.
+Month 6+: Add ads once you have traffic. Evaluate whether conversion quality justifies upgrading CloudConvert volume tier. Consider the $3–4/month no-ads upgrade.
+
+The One Thing That Makes or Breaks This
+Output quality on PDF→Word conversion. That's the feature users remember and talk about. If your converted Word doc looks better than iLovePDF's — fonts intact, tables clean, layout preserved — you win word of mouth. CloudConvert gives you that quality without the Aspose licensing cost early on.
