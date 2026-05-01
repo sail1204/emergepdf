@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const RAILWAY_URL = process.env.RAILWAY_API_URL;
+const RAILWAY_URL = process.env.BACKEND_URL;
 
 export async function POST(req: NextRequest) {
   if (!RAILWAY_URL) {
