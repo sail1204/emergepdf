@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 
 import { toolMarketingCopy } from '@/content/tools';
@@ -5,6 +6,35 @@ import { getEnabledFeatures } from '@/core/features/registry';
 
 import { ToolHub } from './_components/tool-hub';
 import styles from './page.module.css';
+
+export const metadata: Metadata = {
+  title: 'Free PDF Tools Online — Split, Merge, Compress & More',
+  description:
+    'Free online PDF tools that work. Split, merge, compress, convert to Word, and fill PDFs — no signup, no watermarks, files never stored.',
+  alternates: { canonical: 'https://emergepdf.com' },
+  openGraph: {
+    title: 'EmergePDF — Free PDF Tools Online',
+    description: 'Split, merge, compress, convert to Word, and fill PDFs free. No signup required.',
+    url: 'https://emergepdf.com',
+  },
+};
+
+const homeJsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'EmergePDF',
+    url: 'https://emergepdf.com',
+    description: 'Free online PDF tools — split, merge, compress, convert to Word, and fill PDFs.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'EmergePDF',
+    url: 'https://emergepdf.com',
+    description: 'Privacy-first PDF tools with no signup and no watermarks.',
+  },
+];
 
 function ToolCardIcon({ featureKey }: { featureKey: string }) {
   if (featureKey === 'compress') return (
@@ -40,6 +70,7 @@ export default function HomePage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <main>
         <div className={styles.container}>
           <ToolHub features={features.map(({ entry: _, ...rest }) => rest)} />
