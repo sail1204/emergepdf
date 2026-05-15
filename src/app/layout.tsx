@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import Script from "next/script";
 
 import { appMetadata } from "@/core/config/app-metadata";
 import { TopNav } from "./_components/TopNav";
@@ -23,6 +24,13 @@ export default function RootLayout({ children }: RootLayoutProps) {
       <body>
         <TopNav />
         {children}
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-ZRWYXKNWKP" strategy="afterInteractive" />
+        <Script id="gtag-init" strategy="afterInteractive">{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-ZRWYXKNWKP');
+        `}</Script>
       </body>
     </html>
   );
