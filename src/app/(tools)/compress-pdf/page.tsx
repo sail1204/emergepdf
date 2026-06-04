@@ -21,8 +21,8 @@ const faqs = [
     a: "It depends on the level you choose. Low compression keeps quality close to the original. Highest compression achieves the smallest file size but reduces image sharpness noticeably.",
   },
   {
-    q: "Is the PDF compressor free?",
-    a: "Yes, completely free with no signup required.",
+    q: "Is there a free PDF compressor with no signup?",
+    a: "Yes. EmergePDF's PDF compressor is completely free with no signup, no account, and no watermarks on the output.",
   },
   {
     q: "Are my files stored?",

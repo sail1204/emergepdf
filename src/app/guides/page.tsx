@@ -35,6 +35,24 @@ const guides = [
     desc: "Extract specific pages or split into individual files. Quality is unchanged — splitting doesn't re-render anything.",
     readTime: "3 min",
   },
+  {
+    href: "/guides/free-pdf-compressor",
+    title: "Free PDF compressor — no signup, no watermark",
+    desc: "Compress a PDF for free with no account, no watermark, and no catches. Choose Low, Medium, or Highest compression and download in seconds.",
+    readTime: "3 min",
+  },
+  {
+    href: "/guides/merge-pdf-free",
+    title: "Merge PDF free — combine files online",
+    desc: "Merge any number of PDF files for free. Drag to reorder, combine, and download. No account, no watermark, no file count limit.",
+    readTime: "3 min",
+  },
+  {
+    href: "/guides/free-pdf-editor-online",
+    title: "Free PDF editor online — fill, sign and annotate",
+    desc: "Add text, draw a signature, whiteout content, and place tick marks — all free in your browser. No signup, nothing uploaded.",
+    readTime: "4 min",
+  },
 ];
 
 export default function GuidesPage() {

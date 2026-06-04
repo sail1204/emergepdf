@@ -17,8 +17,8 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "Is the PDF splitter free?",
-    a: "Yes, completely free with no signup required.",
+    q: "Is there a free PDF splitter online?",
+    a: "Yes. EmergePDF's PDF splitter is completely free with no signup, no account, and no watermarks on the output.",
   },
   {
     q: "Are my files stored?",

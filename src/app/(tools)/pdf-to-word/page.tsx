@@ -21,8 +21,8 @@ const faqs = [
     a: "Yes, the converter preserves the original layout, fonts, and formatting as closely as possible. Complex multi-column layouts may need some minor cleanup after conversion.",
   },
   {
-    q: "Is the PDF to Word converter free?",
-    a: "Yes, completely free with no signup required.",
+    q: "Is there a free PDF to Word converter online?",
+    a: "Yes. EmergePDF converts PDF to Word completely free with no signup, no account, and no watermarks.",
   },
   {
     q: "Are my files stored?",

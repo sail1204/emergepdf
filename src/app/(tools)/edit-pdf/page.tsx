@@ -21,8 +21,8 @@ const faqs = [
     a: "No. Fill PDF is 100% client-side — all processing happens in your browser. Your files never leave your device.",
   },
   {
-    q: "Is Fill PDF free?",
-    a: "Yes, completely free with no signup required.",
+    q: "Can I fill in a PDF form for free online?",
+    a: "Yes. Fill PDF is completely free with no signup and no account. Everything runs in your browser — nothing is uploaded.",
   },
   {
     q: "Can I sign a PDF with EmergePDF?",

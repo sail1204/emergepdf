@@ -10,7 +10,7 @@ import styles from './page.module.css';
 export const metadata: Metadata = {
   title: 'Free PDF Tools Online — Split, Merge, Compress & More',
   description:
-    'Free online PDF tools that work. Split, merge, compress, convert to Word, and fill PDFs — no signup, no watermarks, files never stored.',
+    'Free PDF tools online — compress, split, merge, convert PDF to Word, and fill PDFs free. No signup, no watermarks, files never stored.',
   alternates: { canonical: 'https://emergepdf.com' },
   openGraph: {
     title: 'EmergePDF — Free PDF Tools Online',

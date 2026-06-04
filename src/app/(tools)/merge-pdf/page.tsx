@@ -17,8 +17,8 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "Is merging PDFs free?",
-    a: "Yes, completely free with no signup required.",
+    q: "Can I merge PDF files for free online?",
+    a: "Yes. EmergePDF's PDF merger is completely free with no signup, no account, and no watermarks on the output.",
   },
   {
     q: "How many PDFs can I merge at once?",
