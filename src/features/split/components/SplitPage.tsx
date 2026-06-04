@@ -164,7 +164,7 @@ export function SplitPage() {
               <path d="M7 1L2 3v4c0 3 2.5 5.5 5 6 2.5-.5 5-3 5-6V3L7 1z" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" />
               <path d="M5 7l1.5 1.5L9 5.5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            Files deleted automatically after 60 minutes. We never read your documents.
+            Files are never stored — deleted immediately after processing.
           </div>
         </>
       )}
@@ -308,7 +308,7 @@ export function SplitPage() {
               <path d="M7 1L2 3v4c0 3 2.5 5.5 5 6 2.5-.5 5-3 5-6V3L7 1z" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" />
               <path d="M5 7l1.5 1.5L9 5.5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            Files deleted automatically after 60 minutes. We never read your documents.
+            Files are never stored — deleted immediately after processing.
           </div>
         </>
       )}
