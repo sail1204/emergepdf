@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/guides/how-to-sign-a-pdf-free`, priority: 0.8, changeFrequency: "monthly" },
     { url: `${BASE}/guides/how-to-convert-pdf-to-word`, priority: 0.8, changeFrequency: "monthly" },
     { url: `${BASE}/guides/how-to-split-a-pdf`, priority: 0.8, changeFrequency: "monthly" },
+    { url: `${BASE}/about`, priority: 0.5, changeFrequency: "yearly" },
     { url: `${BASE}/privacy`, priority: 0.3, changeFrequency: "yearly" },
     { url: `${BASE}/terms`, priority: 0.3, changeFrequency: "yearly" },
   ];

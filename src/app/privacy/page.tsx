@@ -55,6 +55,24 @@ export default function PrivacyPage() {
         </div>
 
         <div className={styles.section}>
+          <p className={styles.sectionTitle}>Security</p>
+          <div className={styles.body}>
+            <p>
+              <strong>HTTPS.</strong> All connections to EmergePDF are encrypted in transit using HTTPS. Unencrypted HTTP connections are automatically redirected.
+            </p>
+            <p>
+              <strong>File handling.</strong> Files processed by server-side tools (Split, Merge, Compress, PDF to Word) are handled in memory and deleted immediately after processing completes. They are not written to permanent disk storage, backed up, or logged.
+            </p>
+            <p>
+              <strong>Security headers.</strong> EmergePDF sets X-Frame-Options, X-Content-Type-Options, and Referrer-Policy headers on all responses to protect against common web vulnerabilities.
+            </p>
+            <p>
+              <strong>Infrastructure.</strong> The site is hosted on Vercel, which is SOC 2 Type 2 compliant. See <a href="https://vercel.com/security" target="_blank" rel="noopener noreferrer">Vercel's security page</a> for details.
+            </p>
+          </div>
+        </div>
+
+        <div className={styles.section}>
           <p className={styles.sectionTitle}>Third-party services</p>
           <div className={styles.body}>
             <ul>

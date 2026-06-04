@@ -181,6 +181,7 @@ export default function HomePage() {
           <div className={styles.footerInner}>
             <span className={styles.footerCopy}>© 2026 EmergePDF</span>
             <nav className={styles.footerLinks} aria-label="Footer">
+              <Link href="/about">About</Link>
               <Link href="/privacy">Privacy</Link>
               <Link href="/terms">Terms</Link>
             </nav>
