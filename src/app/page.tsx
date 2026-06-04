@@ -25,14 +25,27 @@ const homeJsonLd = [
     '@type': 'WebSite',
     name: 'EmergePDF',
     url: 'https://emergepdf.com',
-    description: 'Free online PDF tools — split, merge, compress, convert to Word, and fill PDFs. Files never stored.',
+    description: 'Five free online PDF tools — Split PDF, Merge PDF, Compress PDF, PDF to Word, and Fill PDF. No signup, no watermarks, files never stored.',
   },
   {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'EmergePDF',
     url: 'https://emergepdf.com',
-    description: 'Privacy-first PDF tools with no signup, no watermarks, and no file storage.',
+    description: 'EmergePDF offers five free PDF tools: Split PDF, Merge PDF, Compress PDF, PDF to Word, and Fill PDF (sign & annotate). No account required, no watermarks, files never stored.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'EmergePDF Tools',
+    description: 'Five free online PDF tools — no signup, no watermarks.',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Split PDF', description: 'Split a PDF into individual pages or custom page ranges.', url: 'https://emergepdf.com/split-pdf' },
+      { '@type': 'ListItem', position: 2, name: 'Merge PDF', description: 'Combine multiple PDF files into one document.', url: 'https://emergepdf.com/merge-pdf' },
+      { '@type': 'ListItem', position: 3, name: 'Compress PDF', description: 'Reduce PDF file size with three compression levels.', url: 'https://emergepdf.com/compress-pdf' },
+      { '@type': 'ListItem', position: 4, name: 'PDF to Word', description: 'Convert a PDF to an editable Word DOCX file.', url: 'https://emergepdf.com/pdf-to-word' },
+      { '@type': 'ListItem', position: 5, name: 'Fill PDF', description: 'Add text, signatures, tick marks, and whiteout to any PDF in-browser.', url: 'https://emergepdf.com/edit-pdf' },
+    ],
   },
   {
     '@context': 'https://schema.org',
@@ -132,7 +145,7 @@ export default function HomePage() {
           <section className={styles.introSection}>
             <p className={styles.sectionLabel}>About</p>
             <p className={styles.introText} data-speakable="intro">
-              EmergePDF is a free PDF toolkit for everyday tasks — splitting out pages, combining files, shrinking attachments before sending, converting to Word, and filling in forms or adding signatures. No account needed, no watermarks. Server-side tools delete files immediately after processing. Fill PDF runs entirely in your browser.
+              EmergePDF has five free PDF tools: Split PDF, Merge PDF, Compress PDF, PDF to Word, and Fill PDF. No account needed, no watermarks. Server-side tools delete files immediately after processing. Fill PDF runs entirely in your browser.
             </p>
             <nav className={styles.introCta} aria-label="Quick links">
               <Link href="/guides/how-to-reduce-pdf-file-size" className={styles.introCtaLink}>How to reduce PDF size</Link>
