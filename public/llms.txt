@@ -1,0 +1,26 @@
+# EmergePDF
+> Free online PDF tools. No signup, no watermarks. Server-side files processed and deleted immediately; Fill PDF is entirely client-side.
+
+## Tools
+
+- [Split PDF](https://emergepdf.com/split-pdf): Split a PDF into individual pages or custom page ranges. Outputs a ZIP of separate PDFs. Server-side, files processed and deleted immediately.
+- [Merge PDF](https://emergepdf.com/merge-pdf): Combine multiple PDFs into one document. Drag to reorder before merging. Server-side, files processed and deleted immediately.
+- [Compress PDF](https://emergepdf.com/compress-pdf): Reduce PDF file size with three compression levels — Highest, Medium, Low. Shows size savings before download. Server-side, files processed and deleted immediately.
+- [PDF to Word](https://emergepdf.com/pdf-to-word): Convert a PDF to an editable .docx file. Layout, tables, and fonts are preserved as closely as possible. Works on text-based PDFs only (not scanned). Server-side, files processed and deleted immediately.
+- [Fill PDF](https://emergepdf.com/edit-pdf): Add text, draw signatures, place tick marks and crosses, and whiteout content on any PDF page. 100% client-side — the file never leaves the browser.
+
+## Privacy model
+
+- No user accounts required
+- No watermarks on any output
+- Server-side tools (Split, Merge, Compress, PDF to Word): files are automatically processed and deleted immediately
+- Fill PDF: entirely client-side, files never transmitted to any server
+- No document content is read by humans
+
+## About
+
+EmergePDF is a privacy-first PDF toolkit built for everyday use cases: trimming documents before sharing, combining reports, shrinking attachments, preparing contracts for signing. All tools are free.
+
+## Contact
+
+Website: https://emergepdf.com

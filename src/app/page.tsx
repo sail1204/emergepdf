@@ -25,14 +25,45 @@ const homeJsonLd = [
     '@type': 'WebSite',
     name: 'EmergePDF',
     url: 'https://emergepdf.com',
-    description: 'Free online PDF tools — split, merge, compress, convert to Word, and fill PDFs.',
+    description: 'Free online PDF tools — split, merge, compress, convert to Word, and fill PDFs. Files never stored.',
   },
   {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'EmergePDF',
     url: 'https://emergepdf.com',
-    description: 'Privacy-first PDF tools with no signup and no watermarks.',
+    description: 'Privacy-first PDF tools with no signup, no watermarks, and no file storage.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'What PDF tools are available on EmergePDF?',
+        acceptedAnswer: { '@type': 'Answer', text: 'EmergePDF offers five free tools: Split PDF (separate pages or ranges), Merge PDF (combine multiple files), Compress PDF (reduce file size), PDF to Word (convert to editable .docx), and Fill PDF (add text, signatures, tick marks, and whiteout in-browser).' },
+      },
+      {
+        '@type': 'Question',
+        name: 'Are EmergePDF tools really free?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Yes. All tools are free with no signup required. There are no watermarks on any output.' },
+      },
+      {
+        '@type': 'Question',
+        name: 'Are my files safe on EmergePDF?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Files are never stored. For server-side tools (Split, Merge, Compress, PDF to Word), files are processed and deleted immediately. Fill PDF is entirely client-side — the file never leaves your browser.' },
+      },
+      {
+        '@type': 'Question',
+        name: 'Do I need to create an account?',
+        acceptedAnswer: { '@type': 'Answer', text: 'No account needed. All tools work without signup.' },
+      },
+      {
+        '@type': 'Question',
+        name: 'Which EmergePDF tools work without uploading files?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Fill PDF is 100% client-side — your file never leaves the browser. The other tools (Split, Merge, Compress, PDF to Word) process files on the server, but delete them immediately after.' },
+      },
+    ],
   },
 ];
 
