@@ -128,6 +128,41 @@ export default function HomePage() {
         </div>
       </main>
 
+        <div className={styles.container}>
+          <section className={styles.introSection}>
+            <p className={styles.sectionLabel}>About</p>
+            <p className={styles.introText} data-speakable="intro">
+              EmergePDF is a free PDF toolkit for everyday tasks — splitting out pages, combining files, shrinking attachments before sending, converting to Word, and filling in forms or adding signatures. No account needed, no watermarks. Server-side tools delete files immediately after processing. Fill PDF runs entirely in your browser.
+            </p>
+            <nav className={styles.introCta} aria-label="Quick links">
+              <Link href="/guides/how-to-reduce-pdf-file-size" className={styles.introCtaLink}>How to reduce PDF size</Link>
+              <Link href="/guides/how-to-sign-a-pdf-free" className={styles.introCtaLink}>How to sign a PDF free</Link>
+              <Link href="/guides/how-to-convert-pdf-to-word" className={styles.introCtaLink}>How to convert PDF to Word</Link>
+              <Link href="/guides/how-to-split-a-pdf" className={styles.introCtaLink}>How to split a PDF</Link>
+            </nav>
+          </section>
+        </div>
+
+        <div className={styles.container}>
+          <section className={styles.faqSection}>
+            <p className={styles.sectionLabel}>Common questions</p>
+            <dl className={styles.faqList}>
+              {[
+                { q: "What PDF tools are available on EmergePDF?", a: "Five free tools: Split PDF, Merge PDF, Compress PDF, PDF to Word, and Fill PDF (sign, annotate, whiteout). All free, no signup." },
+                { q: "Are my files safe?", a: "Files are never stored. Server-side tools delete files immediately after processing. Fill PDF is entirely client-side — your file never leaves the browser." },
+                { q: "Do I need to create an account?", a: "No. All tools work without an account." },
+                { q: "Are there watermarks on the output?", a: "No watermarks on any tool, ever." },
+                { q: "Which tools work without uploading files?", a: "Fill PDF is 100% client-side. Split, Merge, Compress, and PDF to Word process files on the server but delete them immediately after." },
+              ].map((item) => (
+                <div key={item.q} className={styles.faqItem}>
+                  <dt>{item.q}</dt>
+                  <dd data-speakable="answer">{item.a}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        </div>
+
       <footer className={styles.footer}>
         <div className={styles.container}>
           <div className={styles.footerInner}>
