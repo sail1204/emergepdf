@@ -47,3 +47,6 @@ yarn-error.log*
 
 # Testing
 coverage/
+
+# local assistant settings
+.claude/
