@@ -51,12 +51,6 @@ flowchart LR
 
 Fill PDF keeps the file on the device. The other four tools upload it, process it and return the result without saving it to any storage; PDF to Word uses temporary files that are deleted after conversion.
 
-## What testing found
-
-The first version sent every upload through the web app, so files above about 4.5 MB failed although the pages promised far more. The first request after an idle spell could also time out. Both were fixed on 30 December 2026: a 6 MB test file now works in all four server tools.
-
-**Still open:** very large or complex files have not been tested against the free service's limited memory, and there are no automated tests.
-
 ## Run it locally
 
 ```bash
