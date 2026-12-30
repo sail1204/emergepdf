@@ -5,6 +5,7 @@ import { useCallback, useEffect, useReducer, useRef } from 'react';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 
 import { takePendingFile } from '@/shared/lib/pending-file';
+import { postToProcessor } from '@/shared/lib/processor';
 
 export type SplitMode = 'pages' | 'ranges' | 'size';
 
@@ -297,7 +298,7 @@ export function useSplitMachine() {
           formData.append('allow_compression', String(config.allowCompression));
         }
 
-        const res = await fetch('/api/split', { method: 'POST', body: formData });
+        const res = await postToProcessor('split', formData);
         if (cancelled) return;
 
         if (!res.ok) {

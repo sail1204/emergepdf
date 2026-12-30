@@ -5,6 +5,7 @@ import { useCallback, useEffect, useReducer, useRef } from 'react';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 
 import { takePendingFile } from '@/shared/lib/pending-file';
+import { postToProcessor } from '@/shared/lib/processor';
 
 export type CompressLevel = 'extreme' | 'recommended' | 'less';
 
@@ -125,7 +126,7 @@ export function useCompressMachine() {
         formData.append('file', file);
         formData.append('level', level);
 
-        const res = await fetch('/api/compress', { method: 'POST', body: formData });
+        const res = await postToProcessor('compress', formData);
         if (cancelled) return;
 
         if (!res.ok) {

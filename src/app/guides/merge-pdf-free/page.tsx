@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "How many PDF files can I merge for free?",
-    a: "There's no limit on the number of files — as long as the total size is under 50MB, all free.",
+    a: "There's no limit on the number of files. Each can be up to 50MB, with 200 pages in total, all free.",
   },
   {
     q: "Can I merge PDFs on my phone for free?",
@@ -101,7 +101,7 @@ export default function MergePdfFreePage() {
             </li>
             <li className={styles.step}>
               <span className={styles.stepNum}>2</span>
-              <p className={styles.stepBody}><strong>Upload your PDFs.</strong> Add two or more files — there's no limit on file count, just a 50MB total size cap.</p>
+              <p className={styles.stepBody}><strong>Upload your PDFs.</strong> Add two or more files — there's no limit on file count. Each file can be up to 50MB, with 200 pages in total.</p>
             </li>
             <li className={styles.step}>
               <span className={styles.stepNum}>3</span>

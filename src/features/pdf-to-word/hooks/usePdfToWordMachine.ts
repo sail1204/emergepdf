@@ -5,6 +5,7 @@ import { useCallback, useEffect, useReducer, useRef } from 'react';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 
 import { takePendingFile } from '@/shared/lib/pending-file';
+import { postToProcessor } from '@/shared/lib/processor';
 
 export type PdfToWordPhase =
   | { phase: 'IDLE' }
@@ -102,7 +103,7 @@ export function usePdfToWordMachine() {
         const formData = new FormData();
         formData.append('file', file);
 
-        const res = await fetch('/api/pdf-to-word', { method: 'POST', body: formData });
+        const res = await postToProcessor('pdf-to-word', formData);
         if (cancelled) return;
 
         if (!res.ok) {

@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(__dirname),
+  // The address is not secret: the browser uploads to it directly.
+  env: {
+    NEXT_PUBLIC_PROCESSOR_URL: process.env.BACKEND_URL ?? '',
+  },
   async headers() {
     return [
       {

@@ -5,6 +5,7 @@ import { useCallback, useEffect, useReducer, useRef } from 'react';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 
 import { takePendingFile, takePendingFiles } from '@/shared/lib/pending-file';
+import { postToProcessor } from '@/shared/lib/processor';
 
 export type MergeFileEntry =
   | { id: string; status: 'loading'; file: File }
@@ -191,7 +192,7 @@ export function useMergeMachine() {
         for (const entry of readyFiles) {
           formData.append('files', entry.file);
         }
-        const res = await fetch('/api/merge', { method: 'POST', body: formData });
+        const res = await postToProcessor('merge', formData);
         if (cancelled) return;
         if (!res.ok) {
           let message = 'Something went wrong. Try again.';

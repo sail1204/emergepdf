@@ -21,11 +21,14 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://emergepdf.com",
+        "https://www.emergepdf.com",
         "https://emergepdf.vercel.app",
         "http://localhost:3000",
     ],
     allow_methods=["POST"],
     allow_headers=["content-type"],
+    # Without this the browser cannot read the sizes shown after compressing.
+    expose_headers=["content-disposition", "x-original-size", "x-compressed-size"],
 )
 
 app.include_router(split_router)

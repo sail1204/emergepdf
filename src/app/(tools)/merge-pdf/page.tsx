@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "How many PDFs can I merge at once?",
-    a: "No hard limit on file count, but total size must be under 50MB.",
+    a: "No hard limit on file count. Each file can be up to 50MB, with 200 pages in total.",
   },
   {
     q: "Are my files stored?",
@@ -110,7 +110,7 @@ export default function MergePdfPage() {
       <feature.entry />
       <section className={styles.contentSection}>
         <p className={styles.intro} data-speakable="intro">
-          Merging joins separate PDFs into one continuous document. Page order follows the file order you set — drag the thumbnails to rearrange before hitting Merge. There are no limits on how many files you can combine, as long as the total stays under 50MB.
+          Merging joins separate PDFs into one continuous document. Page order follows the file order you set — drag the thumbnails to rearrange before hitting Merge. There is no limit on how many files you can combine: each can be up to 50MB, with 200 pages in total.
         </p>
         <p className={styles.faqHeading}>Common questions</p>
         <dl className={styles.faqList}>

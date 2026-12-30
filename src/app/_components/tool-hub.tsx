@@ -49,7 +49,7 @@ type ToolConfig = {
 const TOOL_CONFIG: Record<ProductFeatureKey, ToolConfig> = {
   compress: {
     title: 'Drop your PDF here',
-    hint: 'PDF · Max 100MB',
+    hint: 'PDF · Max 50MB',
     processing: 'Compressing…',
     simulatedSummary: '67% smaller — 0.8 MB saved',
     ariaLabel: 'Choose PDF file to compress',
@@ -57,7 +57,7 @@ const TOOL_CONFIG: Record<ProductFeatureKey, ToolConfig> = {
   },
   merge: {
     title: 'Drop your PDFs here',
-    hint: 'PDF · Up to 20 files · Max 100MB',
+    hint: 'PDF · Up to 20 files · Max 50MB each',
     processing: 'Merging files…',
     simulatedSummary: '12 pages combined into one file',
     ariaLabel: 'Choose PDF files to merge',
@@ -65,7 +65,7 @@ const TOOL_CONFIG: Record<ProductFeatureKey, ToolConfig> = {
   },
   split: {
     title: 'Drop your PDF here',
-    hint: 'PDF · Max 100MB',
+    hint: 'PDF · Max 50MB',
     processing: 'Splitting pages…',
     simulatedSummary: 'Split into 4 files',
     ariaLabel: 'Choose PDF file to split',
